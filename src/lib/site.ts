@@ -8,7 +8,7 @@ export const site = {
   descricao:
     "Agência de tráfego pago e atendimento com IA no WhatsApp para pequenas empresas e autônomos. Os anúncios trazem o cliente, e o WS3 Atendy garante que nenhum fique sem resposta.",
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "5599984195490",
-  email: "ws3.systems@gmail.com",
+  email: "ws3.systems1@gmail.com",
   instagram: { usuario: "ws3.systems", url: "https://instagram.com/ws3.systems" },
   agendaUrl: process.env.NEXT_PUBLIC_AGENDA_URL || "",
   razaoSocial: "[inserir razão social]",
