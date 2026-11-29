@@ -1,6 +1,6 @@
 // Configuração central do site. Novos produtos entram em `produtos` sem mexer na navegação.
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://ws3systems.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://ws3systems.com.br").replace(/\/$/, "");
 
 export const site = {
   nome: "WS3 Systems",
